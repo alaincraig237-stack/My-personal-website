@@ -35,8 +35,8 @@ My goal: Help businesses in Douala grow online.
 To become the reference for Data-Driven Digital Marketing in Cameroon.
 
 ### 📫 Contact Me
-- LinkedIn : [Your link]
-- Email : [Your email]
+- LinkedIn : https://www.linkedin.com/in/alain-akobe-829771349?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email : alaincraig237@gmail.com
 - Location : Douala, Cameroon
 
 > "Marketing without data is like driving with your eyes closed."
